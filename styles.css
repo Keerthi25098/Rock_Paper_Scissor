@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #191d20;
+}
+
+.RPS {
+  width: 70%;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgb(201, 191, 191);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.players {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.choice {
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+#computerImg{
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+}
+
+.choice:hover {
+  transform: scale(1.2);
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 60%;
+}
+/* BUTTON CONTAINER */
+.button-container {
+  margin-top: 20px;
+  display: none; /* hidden initially */
+}
+
+/* TRY AGAIN BUTTON */
+#tryAgainBtn {
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background-color: rgb(39, 53, 53);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#tryAgainBtn:hover {
+  background-color: #094646;
+  transform: scale(1.1);
+}
+
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background: #191d20;
+  color: white;
+}
+
+.wins {
+  font-size: 30px;
+  color: teal;
+}
